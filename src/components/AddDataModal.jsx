@@ -9,8 +9,8 @@ const AddDataModal = ({ isOpen, onClose }) => {
     date: new Date().toISOString().split('T')[0],
     productName: '',
     category: 'Makanan',
-    quantitySold: 1,
-    unitPrice: 0
+    quantitySold: '',
+    unitPrice: ''
   });
 
   if (!isOpen) return null;
@@ -19,26 +19,33 @@ const AddDataModal = ({ isOpen, onClose }) => {
     const { name, value } = e.target;
     setFormData(prev => ({
       ...prev,
-      [name]: name === 'quantitySold' || name === 'unitPrice' ? Number(value) : value
+      [name]: value
     }));
   };
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (!formData.productName || formData.unitPrice <= 0 || formData.quantitySold <= 0) {
+    const qty = Number(formData.quantitySold);
+    const price = Number(formData.unitPrice);
+
+    if (!formData.productName || price <= 0 || qty <= 0) {
       alert('Harap isi semua kolom dengan benar.');
       return;
     }
     
-    addTransaction(formData);
+    addTransaction({
+      ...formData,
+      quantitySold: qty,
+      unitPrice: price
+    });
     
     // Reset form and close
     setFormData({
       date: new Date().toISOString().split('T')[0],
       productName: '',
       category: 'Makanan',
-      quantitySold: 1,
-      unitPrice: 0
+      quantitySold: '',
+      unitPrice: ''
     });
     onClose();
   };
@@ -113,7 +120,6 @@ const AddDataModal = ({ isOpen, onClose }) => {
                 type="number" 
                 name="unitPrice"
                 min="1"
-                step="500"
                 value={formData.unitPrice}
                 onChange={handleChange}
                 className="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500"

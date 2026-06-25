@@ -39,12 +39,32 @@ export const SalesDataProvider = ({ children }) => {
     });
   };
 
+  const updateTransaction = (id, updatedTransaction) => {
+    setSalesData(prevData => {
+      const updatedEntry = {
+        ...updatedTransaction,
+        id: id,
+        revenue: updatedTransaction.quantitySold * updatedTransaction.unitPrice
+      };
+      const newData = prevData.map(item => item.id === id ? updatedEntry : item);
+      return newData.sort((a, b) => new Date(a.date) - new Date(b.date));
+    });
+  };
+
+  const deleteTransaction = (id) => {
+    setSalesData(prevData => prevData.filter(item => item.id !== id));
+  };
+
+  const clearAllData = () => {
+    setSalesData([]);
+  };
+
   const resetData = () => {
     setSalesData(initialData);
   };
 
   return (
-    <SalesDataContext.Provider value={{ salesData, addTransaction, resetData }}>
+    <SalesDataContext.Provider value={{ salesData, addTransaction, updateTransaction, deleteTransaction, clearAllData, resetData }}>
       {children}
     </SalesDataContext.Provider>
   );
