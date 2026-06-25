@@ -1,0 +1,5645 @@
+[
+  {
+    "id": 1,
+    "date": "2024-03-01",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 25000,
+    "revenue": 100000
+  },
+  {
+    "id": 2,
+    "date": "2024-03-01",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 8000,
+    "revenue": 16000
+  },
+  {
+    "id": 3,
+    "date": "2024-03-01",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 150000,
+    "revenue": 300000
+  },
+  {
+    "id": 4,
+    "date": "2024-03-01",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 30000,
+    "revenue": 90000
+  },
+  {
+    "id": 5,
+    "date": "2024-03-01",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 10000,
+    "revenue": 20000
+  },
+  {
+    "id": 6,
+    "date": "2024-03-02",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 7,
+    "date": "2024-03-02",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 200000,
+    "revenue": 600000
+  },
+  {
+    "id": 8,
+    "date": "2024-03-02",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 10000,
+    "revenue": 20000
+  },
+  {
+    "id": 9,
+    "date": "2024-03-02",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 25000,
+    "revenue": 75000
+  },
+  {
+    "id": 10,
+    "date": "2024-03-02",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 10000,
+    "revenue": 40000
+  },
+  {
+    "id": 11,
+    "date": "2024-03-02",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 12,
+    "date": "2024-03-02",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 28000,
+    "revenue": 140000
+  },
+  {
+    "id": 13,
+    "date": "2024-03-02",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 25000,
+    "revenue": 75000
+  },
+  {
+    "id": 14,
+    "date": "2024-03-02",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 12000,
+    "revenue": 24000
+  },
+  {
+    "id": 15,
+    "date": "2024-03-02",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 16,
+    "date": "2024-03-02",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 17,
+    "date": "2024-03-02",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 18,
+    "date": "2024-03-02",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 75000,
+    "revenue": 150000
+  },
+  {
+    "id": 19,
+    "date": "2024-03-02",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 20,
+    "date": "2024-03-02",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 10000,
+    "revenue": 40000
+  },
+  {
+    "id": 21,
+    "date": "2024-03-02",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 22,
+    "date": "2024-03-03",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 23,
+    "date": "2024-03-03",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 24,
+    "date": "2024-03-03",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 25,
+    "date": "2024-03-03",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 28000,
+    "revenue": 140000
+  },
+  {
+    "id": 26,
+    "date": "2024-03-03",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 200000,
+    "revenue": 1000000
+  },
+  {
+    "id": 27,
+    "date": "2024-03-03",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 10000,
+    "revenue": 10000
+  },
+  {
+    "id": 28,
+    "date": "2024-03-03",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 29,
+    "date": "2024-03-03",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 30000,
+    "revenue": 30000
+  },
+  {
+    "id": 30,
+    "date": "2024-03-03",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 31,
+    "date": "2024-03-03",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 8000,
+    "revenue": 16000
+  },
+  {
+    "id": 32,
+    "date": "2024-03-03",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 75000,
+    "revenue": 225000
+  },
+  {
+    "id": 33,
+    "date": "2024-03-04",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 10000,
+    "revenue": 20000
+  },
+  {
+    "id": 34,
+    "date": "2024-03-04",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 28000,
+    "revenue": 28000
+  },
+  {
+    "id": 35,
+    "date": "2024-03-04",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 36,
+    "date": "2024-03-04",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 37,
+    "date": "2024-03-04",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 200000,
+    "revenue": 800000
+  },
+  {
+    "id": 38,
+    "date": "2024-03-04",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 39,
+    "date": "2024-03-05",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 40,
+    "date": "2024-03-05",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 41,
+    "date": "2024-03-05",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 42,
+    "date": "2024-03-05",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 43,
+    "date": "2024-03-05",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 44,
+    "date": "2024-03-05",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 25000,
+    "revenue": 50000
+  },
+  {
+    "id": 45,
+    "date": "2024-03-05",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 75000,
+    "revenue": 300000
+  },
+  {
+    "id": 46,
+    "date": "2024-03-05",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 10000,
+    "revenue": 40000
+  },
+  {
+    "id": 47,
+    "date": "2024-03-05",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 10000,
+    "revenue": 40000
+  },
+  {
+    "id": 48,
+    "date": "2024-03-05",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 49,
+    "date": "2024-03-06",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 50,
+    "date": "2024-03-06",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 51,
+    "date": "2024-03-06",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 150000,
+    "revenue": 750000
+  },
+  {
+    "id": 52,
+    "date": "2024-03-06",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 53,
+    "date": "2024-03-06",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 54,
+    "date": "2024-03-06",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 8000,
+    "revenue": 16000
+  },
+  {
+    "id": 55,
+    "date": "2024-03-06",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 56,
+    "date": "2024-03-06",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 57,
+    "date": "2024-03-06",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 58,
+    "date": "2024-03-06",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 10000,
+    "revenue": 40000
+  },
+  {
+    "id": 59,
+    "date": "2024-03-06",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 30000,
+    "revenue": 90000
+  },
+  {
+    "id": 60,
+    "date": "2024-03-06",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 61,
+    "date": "2024-03-07",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 10000,
+    "revenue": 30000
+  },
+  {
+    "id": 62,
+    "date": "2024-03-07",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 28000,
+    "revenue": 140000
+  },
+  {
+    "id": 63,
+    "date": "2024-03-07",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 64,
+    "date": "2024-03-07",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 25000,
+    "revenue": 100000
+  },
+  {
+    "id": 65,
+    "date": "2024-03-07",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 66,
+    "date": "2024-03-07",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 30000,
+    "revenue": 90000
+  },
+  {
+    "id": 67,
+    "date": "2024-03-07",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 68,
+    "date": "2024-03-07",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 69,
+    "date": "2024-03-07",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 70,
+    "date": "2024-03-08",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 71,
+    "date": "2024-03-08",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 150000,
+    "revenue": 450000
+  },
+  {
+    "id": 72,
+    "date": "2024-03-08",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 73,
+    "date": "2024-03-08",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 200000,
+    "revenue": 1000000
+  },
+  {
+    "id": 74,
+    "date": "2024-03-08",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 75,
+    "date": "2024-03-08",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 75000,
+    "revenue": 300000
+  },
+  {
+    "id": 76,
+    "date": "2024-03-09",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 77,
+    "date": "2024-03-09",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 10000,
+    "revenue": 20000
+  },
+  {
+    "id": 78,
+    "date": "2024-03-09",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 28000,
+    "revenue": 28000
+  },
+  {
+    "id": 79,
+    "date": "2024-03-09",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 28000,
+    "revenue": 56000
+  },
+  {
+    "id": 80,
+    "date": "2024-03-09",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 81,
+    "date": "2024-03-09",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 82,
+    "date": "2024-03-09",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 83,
+    "date": "2024-03-09",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 75000,
+    "revenue": 75000
+  },
+  {
+    "id": 84,
+    "date": "2024-03-09",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 85,
+    "date": "2024-03-09",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 86,
+    "date": "2024-03-10",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 87,
+    "date": "2024-03-10",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 88,
+    "date": "2024-03-10",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 89,
+    "date": "2024-03-10",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 75000,
+    "revenue": 300000
+  },
+  {
+    "id": 90,
+    "date": "2024-03-10",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 10000,
+    "revenue": 40000
+  },
+  {
+    "id": 91,
+    "date": "2024-03-10",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 200000,
+    "revenue": 1000000
+  },
+  {
+    "id": 92,
+    "date": "2024-03-10",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 93,
+    "date": "2024-03-10",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 75000,
+    "revenue": 300000
+  },
+  {
+    "id": 94,
+    "date": "2024-03-10",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 20000,
+    "revenue": 60000
+  },
+  {
+    "id": 95,
+    "date": "2024-03-10",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 30000,
+    "revenue": 150000
+  },
+  {
+    "id": 96,
+    "date": "2024-03-10",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 97,
+    "date": "2024-03-10",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 98,
+    "date": "2024-03-10",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 30000,
+    "revenue": 120000
+  },
+  {
+    "id": 99,
+    "date": "2024-03-10",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 25000,
+    "revenue": 125000
+  },
+  {
+    "id": 100,
+    "date": "2024-03-10",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 101,
+    "date": "2024-03-10",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 28000,
+    "revenue": 56000
+  },
+  {
+    "id": 102,
+    "date": "2024-03-10",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 103,
+    "date": "2024-03-10",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 104,
+    "date": "2024-03-10",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 105,
+    "date": "2024-03-10",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 106,
+    "date": "2024-03-10",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 107,
+    "date": "2024-03-11",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 8000,
+    "revenue": 16000
+  },
+  {
+    "id": 108,
+    "date": "2024-03-11",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 109,
+    "date": "2024-03-11",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 20000,
+    "revenue": 40000
+  },
+  {
+    "id": 110,
+    "date": "2024-03-11",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 111,
+    "date": "2024-03-11",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 112,
+    "date": "2024-03-12",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 113,
+    "date": "2024-03-12",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 114,
+    "date": "2024-03-12",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 75000,
+    "revenue": 300000
+  },
+  {
+    "id": 115,
+    "date": "2024-03-12",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 30000,
+    "revenue": 30000
+  },
+  {
+    "id": 116,
+    "date": "2024-03-12",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 75000,
+    "revenue": 225000
+  },
+  {
+    "id": 117,
+    "date": "2024-03-13",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 28000,
+    "revenue": 112000
+  },
+  {
+    "id": 118,
+    "date": "2024-03-13",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 28000,
+    "revenue": 112000
+  },
+  {
+    "id": 119,
+    "date": "2024-03-13",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 200000,
+    "revenue": 1000000
+  },
+  {
+    "id": 120,
+    "date": "2024-03-13",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 121,
+    "date": "2024-03-13",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 122,
+    "date": "2024-03-13",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 123,
+    "date": "2024-03-13",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 150000,
+    "revenue": 300000
+  },
+  {
+    "id": 124,
+    "date": "2024-03-13",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 75000,
+    "revenue": 150000
+  },
+  {
+    "id": 125,
+    "date": "2024-03-13",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 126,
+    "date": "2024-03-14",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 127,
+    "date": "2024-03-14",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 12000,
+    "revenue": 12000
+  },
+  {
+    "id": 128,
+    "date": "2024-03-14",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 129,
+    "date": "2024-03-14",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 28000,
+    "revenue": 140000
+  },
+  {
+    "id": 130,
+    "date": "2024-03-14",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 28000,
+    "revenue": 56000
+  },
+  {
+    "id": 131,
+    "date": "2024-03-14",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 132,
+    "date": "2024-03-14",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 133,
+    "date": "2024-03-14",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 134,
+    "date": "2024-03-14",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 75000,
+    "revenue": 150000
+  },
+  {
+    "id": 135,
+    "date": "2024-03-14",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 20000,
+    "revenue": 60000
+  },
+  {
+    "id": 136,
+    "date": "2024-03-15",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 137,
+    "date": "2024-03-15",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 138,
+    "date": "2024-03-15",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 139,
+    "date": "2024-03-15",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 140,
+    "date": "2024-03-15",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 141,
+    "date": "2024-03-15",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 142,
+    "date": "2024-03-15",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 30000,
+    "revenue": 90000
+  },
+  {
+    "id": 143,
+    "date": "2024-03-15",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 144,
+    "date": "2024-03-15",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 145,
+    "date": "2024-03-16",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 150000,
+    "revenue": 750000
+  },
+  {
+    "id": 146,
+    "date": "2024-03-16",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 25000,
+    "revenue": 50000
+  },
+  {
+    "id": 147,
+    "date": "2024-03-16",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 200000,
+    "revenue": 600000
+  },
+  {
+    "id": 148,
+    "date": "2024-03-16",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 149,
+    "date": "2024-03-16",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 150,
+    "date": "2024-03-16",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 151,
+    "date": "2024-03-16",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 152,
+    "date": "2024-03-16",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 153,
+    "date": "2024-03-16",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 30000,
+    "revenue": 120000
+  },
+  {
+    "id": 154,
+    "date": "2024-03-16",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 155,
+    "date": "2024-03-16",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 156,
+    "date": "2024-03-16",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 157,
+    "date": "2024-03-16",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 158,
+    "date": "2024-03-16",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 159,
+    "date": "2024-03-16",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 160,
+    "date": "2024-03-16",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 161,
+    "date": "2024-03-16",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 30000,
+    "revenue": 30000
+  },
+  {
+    "id": 162,
+    "date": "2024-03-16",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 8000,
+    "revenue": 16000
+  },
+  {
+    "id": 163,
+    "date": "2024-03-16",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 164,
+    "date": "2024-03-17",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 150000,
+    "revenue": 750000
+  },
+  {
+    "id": 165,
+    "date": "2024-03-17",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 166,
+    "date": "2024-03-17",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 28000,
+    "revenue": 140000
+  },
+  {
+    "id": 167,
+    "date": "2024-03-17",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 28000,
+    "revenue": 28000
+  },
+  {
+    "id": 168,
+    "date": "2024-03-17",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 169,
+    "date": "2024-03-17",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 170,
+    "date": "2024-03-17",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 12000,
+    "revenue": 60000
+  },
+  {
+    "id": 171,
+    "date": "2024-03-17",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 172,
+    "date": "2024-03-17",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 173,
+    "date": "2024-03-17",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 174,
+    "date": "2024-03-17",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 175,
+    "date": "2024-03-17",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 176,
+    "date": "2024-03-17",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 177,
+    "date": "2024-03-18",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 75000,
+    "revenue": 225000
+  },
+  {
+    "id": 178,
+    "date": "2024-03-18",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 179,
+    "date": "2024-03-18",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 180,
+    "date": "2024-03-18",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 181,
+    "date": "2024-03-18",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 200000,
+    "revenue": 800000
+  },
+  {
+    "id": 182,
+    "date": "2024-03-19",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 183,
+    "date": "2024-03-19",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 184,
+    "date": "2024-03-19",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 185,
+    "date": "2024-03-19",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 28000,
+    "revenue": 140000
+  },
+  {
+    "id": 186,
+    "date": "2024-03-19",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 10000,
+    "revenue": 10000
+  },
+  {
+    "id": 187,
+    "date": "2024-03-19",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 188,
+    "date": "2024-03-19",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 189,
+    "date": "2024-03-20",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 190,
+    "date": "2024-03-20",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 10000,
+    "revenue": 40000
+  },
+  {
+    "id": 191,
+    "date": "2024-03-20",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 192,
+    "date": "2024-03-20",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 75000,
+    "revenue": 300000
+  },
+  {
+    "id": 193,
+    "date": "2024-03-20",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 28000,
+    "revenue": 56000
+  },
+  {
+    "id": 194,
+    "date": "2024-03-20",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 195,
+    "date": "2024-03-20",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 75000,
+    "revenue": 150000
+  },
+  {
+    "id": 196,
+    "date": "2024-03-20",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 197,
+    "date": "2024-03-20",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 198,
+    "date": "2024-03-21",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 200000,
+    "revenue": 400000
+  },
+  {
+    "id": 199,
+    "date": "2024-03-21",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 75000,
+    "revenue": 75000
+  },
+  {
+    "id": 200,
+    "date": "2024-03-21",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 8000,
+    "revenue": 16000
+  },
+  {
+    "id": 201,
+    "date": "2024-03-21",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 20000,
+    "revenue": 40000
+  },
+  {
+    "id": 202,
+    "date": "2024-03-21",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 20000,
+    "revenue": 80000
+  },
+  {
+    "id": 203,
+    "date": "2024-03-21",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 204,
+    "date": "2024-03-21",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 205,
+    "date": "2024-03-21",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 206,
+    "date": "2024-03-22",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 207,
+    "date": "2024-03-22",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 30000,
+    "revenue": 30000
+  },
+  {
+    "id": 208,
+    "date": "2024-03-22",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 209,
+    "date": "2024-03-22",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 210,
+    "date": "2024-03-22",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 211,
+    "date": "2024-03-22",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 200000,
+    "revenue": 800000
+  },
+  {
+    "id": 212,
+    "date": "2024-03-23",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 213,
+    "date": "2024-03-23",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 150000,
+    "revenue": 600000
+  },
+  {
+    "id": 214,
+    "date": "2024-03-23",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 215,
+    "date": "2024-03-23",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 216,
+    "date": "2024-03-23",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 217,
+    "date": "2024-03-23",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 218,
+    "date": "2024-03-23",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 150000,
+    "revenue": 450000
+  },
+  {
+    "id": 219,
+    "date": "2024-03-23",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 220,
+    "date": "2024-03-23",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 221,
+    "date": "2024-03-23",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 222,
+    "date": "2024-03-23",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 30000,
+    "revenue": 90000
+  },
+  {
+    "id": 223,
+    "date": "2024-03-23",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 224,
+    "date": "2024-03-23",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 30000,
+    "revenue": 150000
+  },
+  {
+    "id": 225,
+    "date": "2024-03-23",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 226,
+    "date": "2024-03-23",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 75000,
+    "revenue": 300000
+  },
+  {
+    "id": 227,
+    "date": "2024-03-23",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 200000,
+    "revenue": 800000
+  },
+  {
+    "id": 228,
+    "date": "2024-03-23",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 229,
+    "date": "2024-03-24",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 25000,
+    "revenue": 100000
+  },
+  {
+    "id": 230,
+    "date": "2024-03-24",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 231,
+    "date": "2024-03-24",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 150000,
+    "revenue": 450000
+  },
+  {
+    "id": 232,
+    "date": "2024-03-24",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 30000,
+    "revenue": 150000
+  },
+  {
+    "id": 233,
+    "date": "2024-03-24",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 200000,
+    "revenue": 800000
+  },
+  {
+    "id": 234,
+    "date": "2024-03-24",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 235,
+    "date": "2024-03-24",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 236,
+    "date": "2024-03-24",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 12000,
+    "revenue": 60000
+  },
+  {
+    "id": 237,
+    "date": "2024-03-24",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 20000,
+    "revenue": 80000
+  },
+  {
+    "id": 238,
+    "date": "2024-03-24",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 20000,
+    "revenue": 100000
+  },
+  {
+    "id": 239,
+    "date": "2024-03-24",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 200000,
+    "revenue": 800000
+  },
+  {
+    "id": 240,
+    "date": "2024-03-24",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 241,
+    "date": "2024-03-24",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 150000,
+    "revenue": 750000
+  },
+  {
+    "id": 242,
+    "date": "2024-03-24",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 243,
+    "date": "2024-03-25",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 20000,
+    "revenue": 100000
+  },
+  {
+    "id": 244,
+    "date": "2024-03-25",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 245,
+    "date": "2024-03-25",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 246,
+    "date": "2024-03-25",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 247,
+    "date": "2024-03-25",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 248,
+    "date": "2024-03-25",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 30000,
+    "revenue": 90000
+  },
+  {
+    "id": 249,
+    "date": "2024-03-25",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 250,
+    "date": "2024-03-25",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 25000,
+    "revenue": 75000
+  },
+  {
+    "id": 251,
+    "date": "2024-03-25",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 252,
+    "date": "2024-03-25",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 253,
+    "date": "2024-03-25",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 10000,
+    "revenue": 10000
+  },
+  {
+    "id": 254,
+    "date": "2024-03-26",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 255,
+    "date": "2024-03-26",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 75000,
+    "revenue": 225000
+  },
+  {
+    "id": 256,
+    "date": "2024-03-26",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 30000,
+    "revenue": 30000
+  },
+  {
+    "id": 257,
+    "date": "2024-03-26",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 258,
+    "date": "2024-03-26",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 25000,
+    "revenue": 50000
+  },
+  {
+    "id": 259,
+    "date": "2024-03-26",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 260,
+    "date": "2024-03-26",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 10000,
+    "revenue": 50000
+  },
+  {
+    "id": 261,
+    "date": "2024-03-26",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 262,
+    "date": "2024-03-26",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 263,
+    "date": "2024-03-27",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 200000,
+    "revenue": 600000
+  },
+  {
+    "id": 264,
+    "date": "2024-03-27",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 265,
+    "date": "2024-03-27",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 266,
+    "date": "2024-03-27",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 200000,
+    "revenue": 400000
+  },
+  {
+    "id": 267,
+    "date": "2024-03-27",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 25000,
+    "revenue": 125000
+  },
+  {
+    "id": 268,
+    "date": "2024-03-27",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 269,
+    "date": "2024-03-27",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 75000,
+    "revenue": 150000
+  },
+  {
+    "id": 270,
+    "date": "2024-03-27",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 271,
+    "date": "2024-03-27",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 10000,
+    "revenue": 20000
+  },
+  {
+    "id": 272,
+    "date": "2024-03-28",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 273,
+    "date": "2024-03-28",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 25000,
+    "revenue": 125000
+  },
+  {
+    "id": 274,
+    "date": "2024-03-28",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 20000,
+    "revenue": 80000
+  },
+  {
+    "id": 275,
+    "date": "2024-03-28",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 276,
+    "date": "2024-03-28",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 12000,
+    "revenue": 12000
+  },
+  {
+    "id": 277,
+    "date": "2024-03-29",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 25000,
+    "revenue": 75000
+  },
+  {
+    "id": 278,
+    "date": "2024-03-29",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 279,
+    "date": "2024-03-29",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 280,
+    "date": "2024-03-29",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 281,
+    "date": "2024-03-29",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 282,
+    "date": "2024-03-29",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 283,
+    "date": "2024-03-29",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 200000,
+    "revenue": 1000000
+  },
+  {
+    "id": 284,
+    "date": "2024-03-29",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 150000,
+    "revenue": 450000
+  },
+  {
+    "id": 285,
+    "date": "2024-03-29",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 286,
+    "date": "2024-03-29",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 287,
+    "date": "2024-03-30",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 288,
+    "date": "2024-03-30",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 289,
+    "date": "2024-03-30",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 290,
+    "date": "2024-03-30",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 200000,
+    "revenue": 400000
+  },
+  {
+    "id": 291,
+    "date": "2024-03-30",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 75000,
+    "revenue": 300000
+  },
+  {
+    "id": 292,
+    "date": "2024-03-30",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 293,
+    "date": "2024-03-30",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 10000,
+    "revenue": 40000
+  },
+  {
+    "id": 294,
+    "date": "2024-03-30",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 295,
+    "date": "2024-03-30",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 296,
+    "date": "2024-03-30",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 30000,
+    "revenue": 150000
+  },
+  {
+    "id": 297,
+    "date": "2024-03-30",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 298,
+    "date": "2024-03-30",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 25000,
+    "revenue": 50000
+  },
+  {
+    "id": 299,
+    "date": "2024-03-30",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 28000,
+    "revenue": 112000
+  },
+  {
+    "id": 300,
+    "date": "2024-03-31",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 301,
+    "date": "2024-03-31",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 302,
+    "date": "2024-03-31",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 303,
+    "date": "2024-03-31",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 304,
+    "date": "2024-03-31",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 305,
+    "date": "2024-03-31",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 306,
+    "date": "2024-03-31",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 150000,
+    "revenue": 300000
+  },
+  {
+    "id": 307,
+    "date": "2024-03-31",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 308,
+    "date": "2024-03-31",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 309,
+    "date": "2024-03-31",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 150000,
+    "revenue": 750000
+  },
+  {
+    "id": 310,
+    "date": "2024-03-31",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 311,
+    "date": "2024-03-31",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 312,
+    "date": "2024-03-31",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 313,
+    "date": "2024-03-31",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 314,
+    "date": "2024-04-01",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 315,
+    "date": "2024-04-01",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 316,
+    "date": "2024-04-01",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 20000,
+    "revenue": 40000
+  },
+  {
+    "id": 317,
+    "date": "2024-04-01",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 25000,
+    "revenue": 50000
+  },
+  {
+    "id": 318,
+    "date": "2024-04-01",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 75000,
+    "revenue": 300000
+  },
+  {
+    "id": 319,
+    "date": "2024-04-01",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 320,
+    "date": "2024-04-01",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 30000,
+    "revenue": 150000
+  },
+  {
+    "id": 321,
+    "date": "2024-04-01",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 12000,
+    "revenue": 24000
+  },
+  {
+    "id": 322,
+    "date": "2024-04-01",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 323,
+    "date": "2024-04-01",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 324,
+    "date": "2024-04-01",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 28000,
+    "revenue": 112000
+  },
+  {
+    "id": 325,
+    "date": "2024-04-02",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 200000,
+    "revenue": 200000
+  },
+  {
+    "id": 326,
+    "date": "2024-04-02",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 327,
+    "date": "2024-04-02",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 75000,
+    "revenue": 75000
+  },
+  {
+    "id": 328,
+    "date": "2024-04-02",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 329,
+    "date": "2024-04-02",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 330,
+    "date": "2024-04-02",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 331,
+    "date": "2024-04-02",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 332,
+    "date": "2024-04-02",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 75000,
+    "revenue": 225000
+  },
+  {
+    "id": 333,
+    "date": "2024-04-02",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 10000,
+    "revenue": 30000
+  },
+  {
+    "id": 334,
+    "date": "2024-04-03",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 335,
+    "date": "2024-04-03",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 336,
+    "date": "2024-04-03",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 337,
+    "date": "2024-04-03",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 338,
+    "date": "2024-04-03",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 339,
+    "date": "2024-04-03",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 8000,
+    "revenue": 16000
+  },
+  {
+    "id": 340,
+    "date": "2024-04-03",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 341,
+    "date": "2024-04-03",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 10000,
+    "revenue": 10000
+  },
+  {
+    "id": 342,
+    "date": "2024-04-03",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 28000,
+    "revenue": 140000
+  },
+  {
+    "id": 343,
+    "date": "2024-04-03",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 150000,
+    "revenue": 450000
+  },
+  {
+    "id": 344,
+    "date": "2024-04-04",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 345,
+    "date": "2024-04-04",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 346,
+    "date": "2024-04-04",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 28000,
+    "revenue": 112000
+  },
+  {
+    "id": 347,
+    "date": "2024-04-04",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 348,
+    "date": "2024-04-04",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 12000,
+    "revenue": 12000
+  },
+  {
+    "id": 349,
+    "date": "2024-04-04",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 350,
+    "date": "2024-04-04",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 351,
+    "date": "2024-04-04",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 30000,
+    "revenue": 90000
+  },
+  {
+    "id": 352,
+    "date": "2024-04-04",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 8000,
+    "revenue": 16000
+  },
+  {
+    "id": 353,
+    "date": "2024-04-04",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 354,
+    "date": "2024-04-04",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 355,
+    "date": "2024-04-04",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 20000,
+    "revenue": 100000
+  },
+  {
+    "id": 356,
+    "date": "2024-04-05",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 25000,
+    "revenue": 50000
+  },
+  {
+    "id": 357,
+    "date": "2024-04-05",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 30000,
+    "revenue": 30000
+  },
+  {
+    "id": 358,
+    "date": "2024-04-05",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 359,
+    "date": "2024-04-05",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 75000,
+    "revenue": 150000
+  },
+  {
+    "id": 360,
+    "date": "2024-04-05",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 8000,
+    "revenue": 16000
+  },
+  {
+    "id": 361,
+    "date": "2024-04-05",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 200000,
+    "revenue": 400000
+  },
+  {
+    "id": 362,
+    "date": "2024-04-05",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 200000,
+    "revenue": 800000
+  },
+  {
+    "id": 363,
+    "date": "2024-04-05",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 28000,
+    "revenue": 84000
+  },
+  {
+    "id": 364,
+    "date": "2024-04-05",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 75000,
+    "revenue": 225000
+  },
+  {
+    "id": 365,
+    "date": "2024-04-06",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 366,
+    "date": "2024-04-06",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 367,
+    "date": "2024-04-06",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 368,
+    "date": "2024-04-06",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 369,
+    "date": "2024-04-06",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 25000,
+    "revenue": 100000
+  },
+  {
+    "id": 370,
+    "date": "2024-04-06",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 30000,
+    "revenue": 120000
+  },
+  {
+    "id": 371,
+    "date": "2024-04-06",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 372,
+    "date": "2024-04-06",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 373,
+    "date": "2024-04-06",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 374,
+    "date": "2024-04-06",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 10000,
+    "revenue": 30000
+  },
+  {
+    "id": 375,
+    "date": "2024-04-07",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 20000,
+    "revenue": 40000
+  },
+  {
+    "id": 376,
+    "date": "2024-04-07",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 25000,
+    "revenue": 50000
+  },
+  {
+    "id": 377,
+    "date": "2024-04-07",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 150000,
+    "revenue": 600000
+  },
+  {
+    "id": 378,
+    "date": "2024-04-07",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 10000,
+    "revenue": 30000
+  },
+  {
+    "id": 379,
+    "date": "2024-04-07",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 10000,
+    "revenue": 10000
+  },
+  {
+    "id": 380,
+    "date": "2024-04-07",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 28000,
+    "revenue": 28000
+  },
+  {
+    "id": 381,
+    "date": "2024-04-07",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 150000,
+    "revenue": 750000
+  },
+  {
+    "id": 382,
+    "date": "2024-04-07",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 383,
+    "date": "2024-04-07",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 150000,
+    "revenue": 600000
+  },
+  {
+    "id": 384,
+    "date": "2024-04-07",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 150000,
+    "revenue": 450000
+  },
+  {
+    "id": 385,
+    "date": "2024-04-07",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 386,
+    "date": "2024-04-07",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 387,
+    "date": "2024-04-07",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 388,
+    "date": "2024-04-08",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 10000,
+    "revenue": 50000
+  },
+  {
+    "id": 389,
+    "date": "2024-04-08",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 390,
+    "date": "2024-04-08",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 20000,
+    "revenue": 100000
+  },
+  {
+    "id": 391,
+    "date": "2024-04-08",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 392,
+    "date": "2024-04-08",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 20000,
+    "revenue": 100000
+  },
+  {
+    "id": 393,
+    "date": "2024-04-08",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 394,
+    "date": "2024-04-08",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 30000,
+    "revenue": 150000
+  },
+  {
+    "id": 395,
+    "date": "2024-04-08",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 30000,
+    "revenue": 120000
+  },
+  {
+    "id": 396,
+    "date": "2024-04-08",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 397,
+    "date": "2024-04-08",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 200000,
+    "revenue": 800000
+  },
+  {
+    "id": 398,
+    "date": "2024-04-08",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 399,
+    "date": "2024-04-08",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 28000,
+    "revenue": 112000
+  },
+  {
+    "id": 400,
+    "date": "2024-04-09",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 401,
+    "date": "2024-04-09",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 12000,
+    "revenue": 24000
+  },
+  {
+    "id": 402,
+    "date": "2024-04-09",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 10000,
+    "revenue": 20000
+  },
+  {
+    "id": 403,
+    "date": "2024-04-09",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 12000,
+    "revenue": 12000
+  },
+  {
+    "id": 404,
+    "date": "2024-04-09",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 405,
+    "date": "2024-04-09",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 406,
+    "date": "2024-04-09",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 407,
+    "date": "2024-04-09",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 408,
+    "date": "2024-04-09",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 409,
+    "date": "2024-04-09",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 410,
+    "date": "2024-04-09",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 10000,
+    "revenue": 20000
+  },
+  {
+    "id": 411,
+    "date": "2024-04-10",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 412,
+    "date": "2024-04-10",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 12000,
+    "revenue": 24000
+  },
+  {
+    "id": 413,
+    "date": "2024-04-10",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 414,
+    "date": "2024-04-10",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 415,
+    "date": "2024-04-10",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 416,
+    "date": "2024-04-10",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 150000,
+    "revenue": 450000
+  },
+  {
+    "id": 417,
+    "date": "2024-04-10",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 418,
+    "date": "2024-04-10",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 419,
+    "date": "2024-04-10",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 150000,
+    "revenue": 750000
+  },
+  {
+    "id": 420,
+    "date": "2024-04-10",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 421,
+    "date": "2024-04-11",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 422,
+    "date": "2024-04-11",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 423,
+    "date": "2024-04-11",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 30000,
+    "revenue": 120000
+  },
+  {
+    "id": 424,
+    "date": "2024-04-11",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 25000,
+    "revenue": 125000
+  },
+  {
+    "id": 425,
+    "date": "2024-04-11",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 200000,
+    "revenue": 200000
+  },
+  {
+    "id": 426,
+    "date": "2024-04-11",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 200000,
+    "revenue": 1000000
+  },
+  {
+    "id": 427,
+    "date": "2024-04-11",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 10000,
+    "revenue": 20000
+  },
+  {
+    "id": 428,
+    "date": "2024-04-11",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 28000,
+    "revenue": 28000
+  },
+  {
+    "id": 429,
+    "date": "2024-04-11",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 430,
+    "date": "2024-04-11",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 431,
+    "date": "2024-04-11",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 432,
+    "date": "2024-04-12",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 8000,
+    "revenue": 16000
+  },
+  {
+    "id": 433,
+    "date": "2024-04-12",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 200000,
+    "revenue": 600000
+  },
+  {
+    "id": 434,
+    "date": "2024-04-12",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 435,
+    "date": "2024-04-12",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 10000,
+    "revenue": 20000
+  },
+  {
+    "id": 436,
+    "date": "2024-04-12",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 10000,
+    "revenue": 10000
+  },
+  {
+    "id": 437,
+    "date": "2024-04-12",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 438,
+    "date": "2024-04-12",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 439,
+    "date": "2024-04-12",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 440,
+    "date": "2024-04-12",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 441,
+    "date": "2024-04-12",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 442,
+    "date": "2024-04-13",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 443,
+    "date": "2024-04-13",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 444,
+    "date": "2024-04-13",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 445,
+    "date": "2024-04-13",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 20000,
+    "revenue": 100000
+  },
+  {
+    "id": 446,
+    "date": "2024-04-13",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 20000,
+    "revenue": 80000
+  },
+  {
+    "id": 447,
+    "date": "2024-04-13",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 448,
+    "date": "2024-04-13",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 449,
+    "date": "2024-04-13",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 28000,
+    "revenue": 28000
+  },
+  {
+    "id": 450,
+    "date": "2024-04-13",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 20000,
+    "revenue": 80000
+  },
+  {
+    "id": 451,
+    "date": "2024-04-13",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 10000,
+    "revenue": 20000
+  },
+  {
+    "id": 452,
+    "date": "2024-04-13",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 453,
+    "date": "2024-04-13",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 30000,
+    "revenue": 30000
+  },
+  {
+    "id": 454,
+    "date": "2024-04-14",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 20000,
+    "revenue": 40000
+  },
+  {
+    "id": 455,
+    "date": "2024-04-14",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 456,
+    "date": "2024-04-14",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 457,
+    "date": "2024-04-14",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 30000,
+    "revenue": 30000
+  },
+  {
+    "id": 458,
+    "date": "2024-04-14",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 200000,
+    "revenue": 600000
+  },
+  {
+    "id": 459,
+    "date": "2024-04-14",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 150000,
+    "revenue": 300000
+  },
+  {
+    "id": 460,
+    "date": "2024-04-14",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 461,
+    "date": "2024-04-14",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 462,
+    "date": "2024-04-14",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 20000,
+    "revenue": 40000
+  },
+  {
+    "id": 463,
+    "date": "2024-04-14",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 464,
+    "date": "2024-04-14",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 465,
+    "date": "2024-04-14",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 466,
+    "date": "2024-04-14",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 467,
+    "date": "2024-04-14",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 468,
+    "date": "2024-04-14",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 20000,
+    "revenue": 100000
+  },
+  {
+    "id": 469,
+    "date": "2024-04-14",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 470,
+    "date": "2024-04-14",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 471,
+    "date": "2024-04-14",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 472,
+    "date": "2024-04-15",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 473,
+    "date": "2024-04-15",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 474,
+    "date": "2024-04-15",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 475,
+    "date": "2024-04-15",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 28000,
+    "revenue": 28000
+  },
+  {
+    "id": 476,
+    "date": "2024-04-15",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 477,
+    "date": "2024-04-16",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 478,
+    "date": "2024-04-16",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 479,
+    "date": "2024-04-16",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 25000,
+    "revenue": 75000
+  },
+  {
+    "id": 480,
+    "date": "2024-04-16",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 481,
+    "date": "2024-04-16",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 10000,
+    "revenue": 40000
+  },
+  {
+    "id": 482,
+    "date": "2024-04-16",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 12000,
+    "revenue": 60000
+  },
+  {
+    "id": 483,
+    "date": "2024-04-16",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 150000,
+    "revenue": 450000
+  },
+  {
+    "id": 484,
+    "date": "2024-04-16",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 20000,
+    "revenue": 100000
+  },
+  {
+    "id": 485,
+    "date": "2024-04-16",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 20000,
+    "revenue": 80000
+  },
+  {
+    "id": 486,
+    "date": "2024-04-16",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 487,
+    "date": "2024-04-17",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 150000,
+    "revenue": 750000
+  },
+  {
+    "id": 488,
+    "date": "2024-04-17",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 30000,
+    "revenue": 150000
+  },
+  {
+    "id": 489,
+    "date": "2024-04-17",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 490,
+    "date": "2024-04-17",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 20000,
+    "revenue": 100000
+  },
+  {
+    "id": 491,
+    "date": "2024-04-17",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 12000,
+    "revenue": 60000
+  },
+  {
+    "id": 492,
+    "date": "2024-04-17",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 200000,
+    "revenue": 400000
+  },
+  {
+    "id": 493,
+    "date": "2024-04-17",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 25000,
+    "revenue": 75000
+  },
+  {
+    "id": 494,
+    "date": "2024-04-17",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 495,
+    "date": "2024-04-18",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 496,
+    "date": "2024-04-18",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 497,
+    "date": "2024-04-18",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 30000,
+    "revenue": 150000
+  },
+  {
+    "id": 498,
+    "date": "2024-04-18",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 499,
+    "date": "2024-04-18",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 200000,
+    "revenue": 600000
+  },
+  {
+    "id": 500,
+    "date": "2024-04-18",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 501,
+    "date": "2024-04-18",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 502,
+    "date": "2024-04-18",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 503,
+    "date": "2024-04-18",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 12000,
+    "revenue": 48000
+  },
+  {
+    "id": 504,
+    "date": "2024-04-18",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 30000,
+    "revenue": 60000
+  },
+  {
+    "id": 505,
+    "date": "2024-04-18",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 506,
+    "date": "2024-04-19",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 507,
+    "date": "2024-04-19",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 508,
+    "date": "2024-04-19",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 10000,
+    "revenue": 10000
+  },
+  {
+    "id": 509,
+    "date": "2024-04-19",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 510,
+    "date": "2024-04-19",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 20000,
+    "revenue": 40000
+  },
+  {
+    "id": 511,
+    "date": "2024-04-19",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 512,
+    "date": "2024-04-19",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 513,
+    "date": "2024-04-19",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 514,
+    "date": "2024-04-19",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 12000,
+    "revenue": 12000
+  },
+  {
+    "id": 515,
+    "date": "2024-04-20",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 30000,
+    "revenue": 120000
+  },
+  {
+    "id": 516,
+    "date": "2024-04-20",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 517,
+    "date": "2024-04-20",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 518,
+    "date": "2024-04-20",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 519,
+    "date": "2024-04-20",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 520,
+    "date": "2024-04-20",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 521,
+    "date": "2024-04-20",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 20000,
+    "revenue": 60000
+  },
+  {
+    "id": 522,
+    "date": "2024-04-20",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 523,
+    "date": "2024-04-20",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 524,
+    "date": "2024-04-20",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 200000,
+    "revenue": 800000
+  },
+  {
+    "id": 525,
+    "date": "2024-04-20",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 526,
+    "date": "2024-04-20",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 30000,
+    "revenue": 30000
+  },
+  {
+    "id": 527,
+    "date": "2024-04-20",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 528,
+    "date": "2024-04-20",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 529,
+    "date": "2024-04-20",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 530,
+    "date": "2024-04-20",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 12000,
+    "revenue": 60000
+  },
+  {
+    "id": 531,
+    "date": "2024-04-20",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 532,
+    "date": "2024-04-20",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 533,
+    "date": "2024-04-20",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 20000,
+    "revenue": 80000
+  },
+  {
+    "id": 534,
+    "date": "2024-04-21",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 30000,
+    "revenue": 30000
+  },
+  {
+    "id": 535,
+    "date": "2024-04-21",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 536,
+    "date": "2024-04-21",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 20000,
+    "revenue": 60000
+  },
+  {
+    "id": 537,
+    "date": "2024-04-21",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 12000,
+    "revenue": 60000
+  },
+  {
+    "id": 538,
+    "date": "2024-04-21",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 539,
+    "date": "2024-04-21",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 540,
+    "date": "2024-04-21",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 541,
+    "date": "2024-04-21",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 542,
+    "date": "2024-04-21",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 200000,
+    "revenue": 200000
+  },
+  {
+    "id": 543,
+    "date": "2024-04-21",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 544,
+    "date": "2024-04-21",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 545,
+    "date": "2024-04-21",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 546,
+    "date": "2024-04-21",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 547,
+    "date": "2024-04-21",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 548,
+    "date": "2024-04-22",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 549,
+    "date": "2024-04-22",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 30000,
+    "revenue": 90000
+  },
+  {
+    "id": 550,
+    "date": "2024-04-22",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 551,
+    "date": "2024-04-22",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 25000,
+    "revenue": 50000
+  },
+  {
+    "id": 552,
+    "date": "2024-04-22",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 12000,
+    "revenue": 12000
+  },
+  {
+    "id": 553,
+    "date": "2024-04-22",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 10000,
+    "revenue": 30000
+  },
+  {
+    "id": 554,
+    "date": "2024-04-22",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 28000,
+    "revenue": 112000
+  },
+  {
+    "id": 555,
+    "date": "2024-04-23",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 75000,
+    "revenue": 300000
+  },
+  {
+    "id": 556,
+    "date": "2024-04-23",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 557,
+    "date": "2024-04-23",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 4,
+    "unitPrice": 30000,
+    "revenue": 120000
+  },
+  {
+    "id": 558,
+    "date": "2024-04-23",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 8000,
+    "revenue": 24000
+  },
+  {
+    "id": 559,
+    "date": "2024-04-23",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 75000,
+    "revenue": 150000
+  },
+  {
+    "id": 560,
+    "date": "2024-04-23",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 25000,
+    "revenue": 25000
+  },
+  {
+    "id": 561,
+    "date": "2024-04-23",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 562,
+    "date": "2024-04-23",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 563,
+    "date": "2024-04-23",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 15000,
+    "revenue": 60000
+  },
+  {
+    "id": 564,
+    "date": "2024-04-23",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 25000,
+    "revenue": 125000
+  },
+  {
+    "id": 565,
+    "date": "2024-04-23",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 566,
+    "date": "2024-04-24",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 28000,
+    "revenue": 28000
+  },
+  {
+    "id": 567,
+    "date": "2024-04-24",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 25000,
+    "revenue": 125000
+  },
+  {
+    "id": 568,
+    "date": "2024-04-24",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 569,
+    "date": "2024-04-24",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 570,
+    "date": "2024-04-24",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 28000,
+    "revenue": 56000
+  },
+  {
+    "id": 571,
+    "date": "2024-04-25",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 15000,
+    "revenue": 30000
+  },
+  {
+    "id": 572,
+    "date": "2024-04-25",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 15000,
+    "revenue": 15000
+  },
+  {
+    "id": 573,
+    "date": "2024-04-25",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 574,
+    "date": "2024-04-25",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 5000,
+    "revenue": 5000
+  },
+  {
+    "id": 575,
+    "date": "2024-04-25",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 30000,
+    "revenue": 90000
+  },
+  {
+    "id": 576,
+    "date": "2024-04-25",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 10000,
+    "revenue": 50000
+  },
+  {
+    "id": 577,
+    "date": "2024-04-26",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 578,
+    "date": "2024-04-26",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 579,
+    "date": "2024-04-26",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 580,
+    "date": "2024-04-26",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 581,
+    "date": "2024-04-26",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 200000,
+    "revenue": 400000
+  },
+  {
+    "id": 582,
+    "date": "2024-04-26",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 583,
+    "date": "2024-04-26",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 584,
+    "date": "2024-04-26",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 20000,
+    "revenue": 20000
+  },
+  {
+    "id": 585,
+    "date": "2024-04-26",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 586,
+    "date": "2024-04-26",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 587,
+    "date": "2024-04-26",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 588,
+    "date": "2024-04-26",
+    "productName": "Jus Mangga",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 12000,
+    "revenue": 36000
+  },
+  {
+    "id": 589,
+    "date": "2024-04-27",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 150000,
+    "revenue": 150000
+  },
+  {
+    "id": 590,
+    "date": "2024-04-27",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 200000,
+    "revenue": 1000000
+  },
+  {
+    "id": 591,
+    "date": "2024-04-27",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 28000,
+    "revenue": 28000
+  },
+  {
+    "id": 592,
+    "date": "2024-04-27",
+    "productName": "Es Jeruk",
+    "category": "Minuman",
+    "quantitySold": 1,
+    "unitPrice": 8000,
+    "revenue": 8000
+  },
+  {
+    "id": 593,
+    "date": "2024-04-27",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 25000,
+    "revenue": 125000
+  },
+  {
+    "id": 594,
+    "date": "2024-04-27",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 595,
+    "date": "2024-04-27",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 596,
+    "date": "2024-04-27",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 25000,
+    "revenue": 75000
+  },
+  {
+    "id": 597,
+    "date": "2024-04-27",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 598,
+    "date": "2024-04-27",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 5000,
+    "revenue": 15000
+  },
+  {
+    "id": 599,
+    "date": "2024-04-27",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 25000,
+    "revenue": 125000
+  },
+  {
+    "id": 600,
+    "date": "2024-04-27",
+    "productName": "Nasi Goreng",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 25000,
+    "revenue": 125000
+  },
+  {
+    "id": 601,
+    "date": "2024-04-28",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 602,
+    "date": "2024-04-28",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 603,
+    "date": "2024-04-28",
+    "productName": "Kopi Susu",
+    "category": "Minuman",
+    "quantitySold": 3,
+    "unitPrice": 15000,
+    "revenue": 45000
+  },
+  {
+    "id": 604,
+    "date": "2024-04-28",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 75000,
+    "revenue": 75000
+  },
+  {
+    "id": 605,
+    "date": "2024-04-28",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 10000,
+    "revenue": 30000
+  },
+  {
+    "id": 606,
+    "date": "2024-04-28",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 607,
+    "date": "2024-04-28",
+    "productName": "Gantungan Kunci",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 15000,
+    "revenue": 75000
+  },
+  {
+    "id": 608,
+    "date": "2024-04-28",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 1,
+    "unitPrice": 10000,
+    "revenue": 10000
+  },
+  {
+    "id": 609,
+    "date": "2024-04-28",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 610,
+    "date": "2024-04-28",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 5,
+    "unitPrice": 75000,
+    "revenue": 375000
+  },
+  {
+    "id": 611,
+    "date": "2024-04-28",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 5000,
+    "revenue": 20000
+  },
+  {
+    "id": 612,
+    "date": "2024-04-28",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 613,
+    "date": "2024-04-28",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 4,
+    "unitPrice": 8000,
+    "revenue": 32000
+  },
+  {
+    "id": 614,
+    "date": "2024-04-28",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 1,
+    "unitPrice": 75000,
+    "revenue": 75000
+  },
+  {
+    "id": 615,
+    "date": "2024-04-28",
+    "productName": "Es Teh Manis",
+    "category": "Minuman",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 616,
+    "date": "2024-04-28",
+    "productName": "Tahu Isi",
+    "category": "Snack",
+    "quantitySold": 2,
+    "unitPrice": 5000,
+    "revenue": 10000
+  },
+  {
+    "id": 617,
+    "date": "2024-04-28",
+    "productName": "Batik Tulis",
+    "category": "Produk Lokal",
+    "quantitySold": 4,
+    "unitPrice": 200000,
+    "revenue": 800000
+  },
+  {
+    "id": 618,
+    "date": "2024-04-29",
+    "productName": "Mie Ayam",
+    "category": "Makanan",
+    "quantitySold": 2,
+    "unitPrice": 20000,
+    "revenue": 40000
+  },
+  {
+    "id": 619,
+    "date": "2024-04-29",
+    "productName": "Kacang Atom",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 8000,
+    "revenue": 40000
+  },
+  {
+    "id": 620,
+    "date": "2024-04-29",
+    "productName": "Pisang Goreng",
+    "category": "Snack",
+    "quantitySold": 5,
+    "unitPrice": 5000,
+    "revenue": 25000
+  },
+  {
+    "id": 621,
+    "date": "2024-04-29",
+    "productName": "Kain Tenun",
+    "category": "Produk Lokal",
+    "quantitySold": 3,
+    "unitPrice": 150000,
+    "revenue": 450000
+  },
+  {
+    "id": 622,
+    "date": "2024-04-29",
+    "productName": "Kerajinan Kayu",
+    "category": "Produk Lokal",
+    "quantitySold": 2,
+    "unitPrice": 75000,
+    "revenue": 150000
+  },
+  {
+    "id": 623,
+    "date": "2024-04-29",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 1,
+    "unitPrice": 28000,
+    "revenue": 28000
+  },
+  {
+    "id": 624,
+    "date": "2024-04-29",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 28000,
+    "revenue": 84000
+  },
+  {
+    "id": 625,
+    "date": "2024-04-29",
+    "productName": "Sate Ayam",
+    "category": "Makanan",
+    "quantitySold": 5,
+    "unitPrice": 30000,
+    "revenue": 150000
+  },
+  {
+    "id": 626,
+    "date": "2024-04-29",
+    "productName": "Keripik Singkong",
+    "category": "Snack",
+    "quantitySold": 3,
+    "unitPrice": 10000,
+    "revenue": 30000
+  },
+  {
+    "id": 627,
+    "date": "2024-04-29",
+    "productName": "Ayam Penyet",
+    "category": "Makanan",
+    "quantitySold": 3,
+    "unitPrice": 28000,
+    "revenue": 84000
+  }
+]
